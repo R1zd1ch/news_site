@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--background: #1e1b2e;
+	--foreground: #e9d5ff;
+	--accent: #7c3aed;
+	--accent-hover: #6d28d9;
+	--card-bg: #2d1b3d;
+	--card-border: #4c1d95;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #1e1b2e;
+		--foreground: #e9d5ff;
+	}
+}
+
+body {
+	color: var(--foreground);
+	background: var(--background);
+	font-family: Arial, Helvetica, sans-serif;
+	min-height: 100vh;
+}
+
+@layer utilities {
+	.text-balance {
+		text-wrap: balance;
+	}
+
+	.card-hover {
+		transition: all 0.3s ease;
+	}
+
+	.card-hover:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 20px 25px -5px rgba(124, 58, 237, 0.2);
+	}
+}
